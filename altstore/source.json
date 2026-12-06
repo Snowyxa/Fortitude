@@ -1,0 +1,36 @@
+{
+  "name": "Fortitude",
+  "subtitle": "My training app",
+  "identifier": "io.github.snowyxa.fortitude",
+  "sourceURL": "https://raw.githubusercontent.com/Snowyxa/Fortitude/main/altstore/source.json",
+  "iconURL": "https://raw.githubusercontent.com/Snowyxa/Fortitude/main/altstore/icon.png",
+  "tintColor": "#F0F0F0",
+  "apps": [
+    {
+      "name": "Fortitude",
+      "bundleIdentifier": "app.fortitude.personal.k7q2",
+      "developerName": "Snowyxa",
+      "subtitle": "Train around tennis. Stay healthy.",
+      "localizedDescription": "Weekly plan, workout logging, calisthenics progressions, body weight and an injury coach.",
+      "iconURL": "https://raw.githubusercontent.com/Snowyxa/Fortitude/main/altstore/icon.png",
+      "tintColor": "#F0F0F0",
+      "versions": [
+        {
+          "version": "1.0.1",
+          "buildVersion": "1",
+          "date": "2026-12-06T23:05:43Z",
+          "localizedDescription": "Fortitude: SwiftUI training app + AltStore build",
+          "downloadURL": "https://github.com/Snowyxa/Fortitude/releases/download/v1.0.1/Fortitude.ipa",
+          "size": 7685518,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "version": "1.0.1",
+      "versionDate": "2026-12-06T23:05:43Z",
+      "versionDescription": "Fortitude: SwiftUI training app + AltStore build",
+      "downloadURL": "https://github.com/Snowyxa/Fortitude/releases/download/v1.0.1/Fortitude.ipa",
+      "size": 7685518
+    }
+  ],
+  "news": []
+}
