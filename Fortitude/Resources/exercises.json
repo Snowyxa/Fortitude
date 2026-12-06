@@ -1,0 +1,1357 @@
+{
+ "exercises": [
+  {
+   "id": "scap_pullup",
+   "name": "Scapular pull-up",
+   "category": "pull",
+   "cues": [
+    "Hang with straight arms",
+    "Pull shoulder blades down and back",
+    "Arms stay straight",
+    "Slow on the way down"
+   ],
+   "why": "Teaches shoulder control. Base for every pull-up.",
+   "sets": 3,
+   "reps": "8-10",
+   "timed": false,
+   "stresses": [
+    "shoulder"
+   ],
+   "equipment": "Bodyweight",
+   "images": [
+    "scap_pullup_0.jpg",
+    "scap_pullup_1.jpg"
+   ],
+   "progression": "Pull-up",
+   "level": 1
+  },
+  {
+   "id": "inverted_row",
+   "name": "Inverted row",
+   "category": "pull",
+   "cues": [
+    "Body straight like a plank",
+    "Pull chest to the bar",
+    "Squeeze shoulder blades",
+    "Lower slowly"
+   ],
+   "why": "Horizontal pull. Balances all the forehand and serve pushing.",
+   "sets": 3,
+   "reps": "8-12",
+   "timed": false,
+   "stresses": [
+    "shoulder",
+    "elbow"
+   ],
+   "equipment": "Bodyweight",
+   "images": [
+    "inverted_row_0.jpg",
+    "inverted_row_1.jpg"
+   ],
+   "progression": "Pull-up",
+   "level": 2
+  },
+  {
+   "id": "band_pullup",
+   "name": "Band-assisted pull-up",
+   "category": "pull",
+   "cues": [
+    "Band under knee or foot",
+    "Start from a dead hang",
+    "Chin over the bar",
+    "Control the way down"
+   ],
+   "why": "Full pull-up pattern with help.",
+   "sets": 3,
+   "reps": "5-8",
+   "timed": false,
+   "stresses": [
+    "shoulder",
+    "elbow"
+   ],
+   "equipment": "Band + bar",
+   "images": [
+    "band_pullup_0.jpg",
+    "band_pullup_1.jpg"
+   ],
+   "progression": "Pull-up",
+   "level": 3
+  },
+  {
+   "id": "pullup",
+   "name": "Pull-up",
+   "category": "pull",
+   "cues": [
+    "Shoulders down first",
+    "Elbows to your ribs",
+    "Chin over the bar",
+    "No swinging"
+   ],
+   "why": "Strong back = healthier shoulders on the serve.",
+   "sets": 4,
+   "reps": "4-8",
+   "timed": false,
+   "stresses": [
+    "shoulder",
+    "elbow"
+   ],
+   "equipment": "Bar",
+   "images": [
+    "pullup_0.jpg",
+    "pullup_1.jpg"
+   ],
+   "progression": "Pull-up",
+   "level": 4
+  },
+  {
+   "id": "muscle_up",
+   "name": "Muscle-up",
+   "category": "pull",
+   "cues": [
+    "Explosive pull to the chest",
+    "Lean forward over the bar",
+    "Press out to straight arms",
+    "Master 10 pull-ups first"
+   ],
+   "why": "Top skill. Power + control.",
+   "sets": 4,
+   "reps": "2-5",
+   "timed": false,
+   "stresses": [
+    "shoulder",
+    "elbow",
+    "wrist"
+   ],
+   "equipment": "Bar",
+   "images": [
+    "muscle_up_0.jpg",
+    "muscle_up_1.jpg"
+   ],
+   "progression": "Pull-up",
+   "level": 5
+  },
+  {
+   "id": "db_row",
+   "name": "One-arm dumbbell row",
+   "category": "pull",
+   "cues": [
+    "Flat back, hand on bench",
+    "Pull elbow to your hip",
+    "No twisting",
+    "Pause at the top"
+   ],
+   "why": "One side at a time, like tennis.",
+   "sets": 3,
+   "reps": "8-12",
+   "timed": false,
+   "stresses": [
+    "lowerBack",
+    "elbow"
+   ],
+   "equipment": "Dumbbell + bench",
+   "images": [
+    "db_row_0.jpg",
+    "db_row_1.jpg"
+   ]
+  },
+  {
+   "id": "incline_pushup",
+   "name": "Incline push-up",
+   "category": "push",
+   "cues": [
+    "Hands on a bench",
+    "Body in one straight line",
+    "Elbows at 45 degrees",
+    "Chest to the bench"
+   ],
+   "why": "Easy start of the push-up line.",
+   "sets": 3,
+   "reps": "10-15",
+   "timed": false,
+   "stresses": [
+    "shoulder",
+    "wrist"
+   ],
+   "equipment": "Bodyweight",
+   "images": [
+    "incline_pushup_0.jpg",
+    "incline_pushup_1.jpg"
+   ],
+   "progression": "Push-up",
+   "level": 1
+  },
+  {
+   "id": "pushup",
+   "name": "Push-up",
+   "category": "push",
+   "cues": [
+    "Squeeze glutes and core",
+    "Elbows at 45 degrees",
+    "Chest to the floor",
+    "Push the floor away at the top"
+   ],
+   "why": "Push strength plus core stability.",
+   "sets": 3,
+   "reps": "10-20",
+   "timed": false,
+   "stresses": [
+    "shoulder",
+    "wrist"
+   ],
+   "equipment": "Bodyweight",
+   "images": [
+    "pushup_0.jpg",
+    "pushup_1.jpg"
+   ],
+   "progression": "Push-up",
+   "level": 2
+  },
+  {
+   "id": "decline_pushup",
+   "name": "Decline push-up",
+   "category": "push",
+   "cues": [
+    "Feet on a bench",
+    "Body straight",
+    "Lower with control",
+    "Full lockout"
+   ],
+   "why": "More load on the shoulders. Step towards pike push-ups.",
+   "sets": 3,
+   "reps": "8-15",
+   "timed": false,
+   "stresses": [
+    "shoulder",
+    "wrist"
+   ],
+   "equipment": "Bodyweight",
+   "images": [
+    "decline_pushup_0.jpg",
+    "decline_pushup_1.jpg"
+   ],
+   "progression": "Push-up",
+   "level": 3
+  },
+  {
+   "id": "plyo_pushup",
+   "name": "Plyo push-up",
+   "category": "push",
+   "cues": [
+    "Explode up, hands leave the floor",
+    "Land soft with bent elbows",
+    "Reset each rep",
+    "Quality over quantity"
+   ],
+   "why": "Upper body power for serves.",
+   "sets": 3,
+   "reps": "5-8",
+   "timed": false,
+   "stresses": [
+    "shoulder",
+    "wrist",
+    "elbow"
+   ],
+   "equipment": "Bodyweight",
+   "images": [
+    "plyo_pushup_0.jpg",
+    "plyo_pushup_1.jpg"
+   ],
+   "progression": "Push-up",
+   "level": 4
+  },
+  {
+   "id": "bench_dip",
+   "name": "Bench dip",
+   "category": "push",
+   "cues": [
+    "Hands on bench behind you",
+    "Shoulders away from ears",
+    "Elbows point back",
+    "Only go to 90 degrees"
+   ],
+   "why": "Easy start for dips.",
+   "sets": 3,
+   "reps": "10-15",
+   "timed": false,
+   "stresses": [
+    "shoulder",
+    "wrist"
+   ],
+   "equipment": "Bodyweight",
+   "images": [
+    "bench_dip_0.jpg",
+    "bench_dip_1.jpg"
+   ],
+   "progression": "Dip",
+   "level": 1
+  },
+  {
+   "id": "bar_dip",
+   "name": "Parallel bar dip",
+   "category": "push",
+   "cues": [
+    "Lock out at the top",
+    "Lean forward a little",
+    "Lower until shoulders are at elbow height",
+    "Stop if shoulders pinch"
+   ],
+   "why": "Strong pressing with your own body weight.",
+   "sets": 3,
+   "reps": "6-12",
+   "timed": false,
+   "stresses": [
+    "shoulder",
+    "elbow",
+    "wrist"
+   ],
+   "equipment": "Dip bars",
+   "images": [
+    "bar_dip_0.jpg",
+    "bar_dip_1.jpg"
+   ],
+   "progression": "Dip",
+   "level": 2
+  },
+  {
+   "id": "ring_dip",
+   "name": "Ring dip",
+   "category": "push",
+   "cues": [
+    "Rings close to your body",
+    "Turn rings out at the top",
+    "Slow and controlled",
+    "Master bar dips first"
+   ],
+   "why": "Unstable rings train shoulder stability.",
+   "sets": 3,
+   "reps": "5-8",
+   "timed": false,
+   "stresses": [
+    "shoulder",
+    "elbow",
+    "wrist"
+   ],
+   "equipment": "Rings",
+   "images": [
+    "ring_dip_0.jpg",
+    "ring_dip_1.jpg"
+   ],
+   "progression": "Dip",
+   "level": 3
+  },
+  {
+   "id": "pike_pushup",
+   "name": "Pike push-up",
+   "category": "push",
+   "cues": [
+    "Hips high, body like an upside-down V",
+    "Head goes forward of your hands",
+    "Elbows at 45 degrees",
+    "Feet on a box to make it harder"
+   ],
+   "why": "Overhead strength without a barbell.",
+   "sets": 3,
+   "reps": "6-10",
+   "timed": false,
+   "stresses": [
+    "shoulder",
+    "wrist"
+   ],
+   "equipment": "Bodyweight",
+   "images": [],
+   "progression": "Overhead press",
+   "level": 1
+  },
+  {
+   "id": "hspu",
+   "name": "Handstand push-up (wall)",
+   "category": "push",
+   "cues": [
+    "Kick up to a wall",
+    "Squeeze core and glutes",
+    "Head to a mat, slow",
+    "Use a pad under your head"
+   ],
+   "why": "Top overhead skill.",
+   "sets": 3,
+   "reps": "3-6",
+   "timed": false,
+   "stresses": [
+    "shoulder",
+    "wrist"
+   ],
+   "equipment": "Bodyweight",
+   "images": [
+    "hspu_0.jpg",
+    "hspu_1.jpg"
+   ],
+   "progression": "Overhead press",
+   "level": 2
+  },
+  {
+   "id": "lu_raise",
+   "name": "Lu raise",
+   "category": "shoulderCare",
+   "cues": [
+    "Light plates or dumbbells, thumbs up",
+    "Raise in front, all the way overhead",
+    "Slow 3-second lower",
+    "Ribs down, no arching"
+   ],
+   "why": "Strengthens shoulder through full range. Your favourite.",
+   "sets": 3,
+   "reps": "10-12",
+   "timed": false,
+   "stresses": [
+    "shoulder"
+   ],
+   "equipment": "Light plates",
+   "images": []
+  },
+  {
+   "id": "face_pull",
+   "name": "Face pull",
+   "category": "shoulderCare",
+   "cues": [
+    "Rope at face height",
+    "Pull to your forehead",
+    "Turn hands out at the end",
+    "Pause 1 second"
+   ],
+   "why": "Rear shoulder + rotator cuff. Classic tennis prehab.",
+   "sets": 3,
+   "reps": "12-15",
+   "timed": false,
+   "stresses": [
+    "shoulder"
+   ],
+   "equipment": "Cable + rope",
+   "images": [
+    "face_pull_0.jpg",
+    "face_pull_1.jpg"
+   ]
+  },
+  {
+   "id": "band_er",
+   "name": "Band external rotation",
+   "category": "shoulderCare",
+   "cues": [
+    "Elbow at your side (towel under it)",
+    "Rotate hand outwards",
+    "Slow back in",
+    "Light band, no pain"
+   ],
+   "why": "Protects the rotator cuff that slows down your serve.",
+   "sets": 3,
+   "reps": "12-15",
+   "timed": false,
+   "stresses": [],
+   "equipment": "Band",
+   "images": [
+    "band_er_0.jpg",
+    "band_er_1.jpg"
+   ]
+  },
+  {
+   "id": "cable_er",
+   "name": "Cable external rotation",
+   "category": "shoulderCare",
+   "cues": [
+    "Cable at elbow height",
+    "Elbow glued to your side",
+    "Rotate out, slow back",
+    "Light weight"
+   ],
+   "why": "Same as band version, easier to add load.",
+   "sets": 3,
+   "reps": "12-15",
+   "timed": false,
+   "stresses": [
+    "shoulder"
+   ],
+   "equipment": "Cable",
+   "images": [
+    "cable_er_0.jpg",
+    "cable_er_1.jpg"
+   ]
+  },
+  {
+   "id": "cuban_press",
+   "name": "Cuban press",
+   "category": "shoulderCare",
+   "cues": [
+    "Light dumbbells",
+    "Upright row to elbows at shoulder height",
+    "Rotate forearms up",
+    "Press overhead, then reverse"
+   ],
+   "why": "Rotator cuff + overhead in one move.",
+   "sets": 3,
+   "reps": "8-10",
+   "timed": false,
+   "stresses": [
+    "shoulder"
+   ],
+   "equipment": "Light dumbbells",
+   "images": []
+  },
+  {
+   "id": "ytw",
+   "name": "Y-T-W raise",
+   "category": "shoulderCare",
+   "cues": [
+    "Lie face-down on an incline bench",
+    "Arms make a Y, then T, then W",
+    "Thumbs up",
+    "Very light or no weight"
+   ],
+   "why": "Lower traps and shoulder blades. Great for posture.",
+   "sets": 2,
+   "reps": "8 each",
+   "timed": false,
+   "stresses": [
+    "shoulder"
+   ],
+   "equipment": "Incline bench",
+   "images": []
+  },
+  {
+   "id": "band_pull_apart",
+   "name": "Band pull-apart",
+   "category": "shoulderCare",
+   "cues": [
+    "Arms straight at chest height",
+    "Pull band to your chest",
+    "Squeeze shoulder blades",
+    "Control back"
+   ],
+   "why": "Quick warm-up for the upper back.",
+   "sets": 2,
+   "reps": "15-20",
+   "timed": false,
+   "stresses": [],
+   "equipment": "Band",
+   "images": [
+    "band_pull_apart_0.jpg",
+    "band_pull_apart_1.jpg"
+   ]
+  },
+  {
+   "id": "rev_fly_er",
+   "name": "Reverse fly with rotation",
+   "category": "shoulderCare",
+   "cues": [
+    "Hinge forward, flat back",
+    "Light dumbbells",
+    "Raise wide, rotate thumbs up",
+    "Slow down"
+   ],
+   "why": "Rear delts and cuff together.",
+   "sets": 3,
+   "reps": "10-12",
+   "timed": false,
+   "stresses": [
+    "shoulder",
+    "lowerBack"
+   ],
+   "equipment": "Light dumbbells",
+   "images": [
+    "rev_fly_er_0.jpg",
+    "rev_fly_er_1.jpg"
+   ]
+  },
+  {
+   "id": "scap_pushup",
+   "name": "Scapular push-up",
+   "category": "shoulderCare",
+   "cues": [
+    "Push-up position, arms straight",
+    "Let chest sink between shoulder blades",
+    "Push the floor away",
+    "Arms never bend"
+   ],
+   "why": "Trains the serratus. Keeps shoulder blades stable.",
+   "sets": 2,
+   "reps": "10-15",
+   "timed": false,
+   "stresses": [
+    "wrist"
+   ],
+   "equipment": "Bodyweight",
+   "images": []
+  },
+  {
+   "id": "goblet_squat",
+   "name": "Goblet squat",
+   "category": "legs",
+   "cues": [
+    "Hold weight at your chest",
+    "Knees follow your toes",
+    "Sit deep between your hips",
+    "Chest up"
+   ],
+   "why": "Strong, deep squat for low tennis balls.",
+   "sets": 3,
+   "reps": "8-12",
+   "timed": false,
+   "stresses": [
+    "knee",
+    "hip"
+   ],
+   "equipment": "Dumbbell or kettlebell",
+   "images": [
+    "goblet_squat_0.jpg",
+    "goblet_squat_1.jpg"
+   ]
+  },
+  {
+   "id": "split_squat",
+   "name": "Split squat",
+   "category": "legs",
+   "cues": [
+    "Long stance",
+    "Back knee down to the floor",
+    "Front knee over the foot",
+    "Stay tall"
+   ],
+   "why": "One leg at a time, like lunging for a ball.",
+   "sets": 3,
+   "reps": "8-10 each",
+   "timed": false,
+   "stresses": [
+    "knee",
+    "hip"
+   ],
+   "equipment": "Dumbbells",
+   "images": [
+    "split_squat_0.jpg",
+    "split_squat_1.jpg"
+   ]
+  },
+  {
+   "id": "sl_rdl",
+   "name": "Single-leg Romanian deadlift",
+   "category": "legs",
+   "cues": [
+    "Soft knee on the standing leg",
+    "Hips back, back flat",
+    "Back leg in line with body",
+    "Hips stay square"
+   ],
+   "why": "Balance + hamstrings. Protects against hamstring strains.",
+   "sets": 3,
+   "reps": "8 each",
+   "timed": false,
+   "stresses": [
+    "lowerBack",
+    "hip"
+   ],
+   "equipment": "Kettlebell",
+   "images": [
+    "sl_rdl_0.jpg",
+    "sl_rdl_1.jpg"
+   ]
+  },
+  {
+   "id": "rdl",
+   "name": "Romanian deadlift",
+   "category": "legs",
+   "cues": [
+    "Bar close to your legs",
+    "Push hips back",
+    "Flat back",
+    "Stand up by squeezing glutes"
+   ],
+   "why": "Strong posterior chain for sprinting and stopping.",
+   "sets": 3,
+   "reps": "6-10",
+   "timed": false,
+   "stresses": [
+    "lowerBack",
+    "hip"
+   ],
+   "equipment": "Barbell",
+   "images": [
+    "rdl_0.jpg",
+    "rdl_1.jpg"
+   ]
+  },
+  {
+   "id": "step_up",
+   "name": "Step-up",
+   "category": "legs",
+   "cues": [
+    "Whole foot on the box",
+    "Drive through the front heel",
+    "Don't push off the back foot",
+    "Control down"
+   ],
+   "why": "Single-leg strength, knee friendly.",
+   "sets": 3,
+   "reps": "8 each",
+   "timed": false,
+   "stresses": [
+    "knee"
+   ],
+   "equipment": "Box + dumbbells",
+   "images": [
+    "step_up_0.jpg",
+    "step_up_1.jpg"
+   ]
+  },
+  {
+   "id": "nordic",
+   "name": "Nordic curl",
+   "category": "legs",
+   "cues": [
+    "Ankles locked under a pad",
+    "Body straight from knees to head",
+    "Lower as slow as you can",
+    "Catch with hands, push back up"
+   ],
+   "why": "Best exercise against hamstring injuries.",
+   "sets": 3,
+   "reps": "4-6",
+   "timed": false,
+   "stresses": [
+    "knee"
+   ],
+   "equipment": "Pad or partner",
+   "images": [
+    "nordic_0.jpg",
+    "nordic_1.jpg"
+   ]
+  },
+  {
+   "id": "copenhagen",
+   "name": "Copenhagen plank",
+   "category": "legs",
+   "cues": [
+    "Top leg on a bench (knee = easier)",
+    "Lift your hips into a side plank",
+    "Body straight",
+    "Hold, then switch"
+   ],
+   "why": "Strong groin. Protects against adductor strains from side steps.",
+   "sets": 3,
+   "reps": "20 s each",
+   "timed": true,
+   "stresses": [
+    "hip"
+   ],
+   "equipment": "Bench",
+   "images": []
+  },
+  {
+   "id": "calf_raise",
+   "name": "Calf raise",
+   "category": "legs",
+   "cues": [
+    "Balls of feet on an edge",
+    "Full stretch at the bottom",
+    "Rise up high",
+    "Slow 3-second lower"
+   ],
+   "why": "Protects Achilles and calves for quick footwork.",
+   "sets": 3,
+   "reps": "12-15",
+   "timed": false,
+   "stresses": [
+    "ankle"
+   ],
+   "equipment": "Step",
+   "images": [
+    "calf_raise_0.jpg",
+    "calf_raise_1.jpg"
+   ]
+  },
+  {
+   "id": "plank",
+   "name": "Plank",
+   "category": "core",
+   "cues": [
+    "Elbows under shoulders",
+    "Squeeze glutes",
+    "Ribs down",
+    "Breathe normally"
+   ],
+   "why": "Basic anti-extension core.",
+   "sets": 3,
+   "reps": "40 s",
+   "timed": true,
+   "stresses": [
+    "shoulder"
+   ],
+   "equipment": "Bodyweight",
+   "images": [
+    "plank_0.jpg",
+    "plank_1.jpg"
+   ]
+  },
+  {
+   "id": "side_plank",
+   "name": "Side plank",
+   "category": "core",
+   "cues": [
+    "Elbow under shoulder",
+    "Hips high",
+    "Body straight",
+    "Hold, then switch sides"
+   ],
+   "why": "Side core for rotation and lateral moves.",
+   "sets": 3,
+   "reps": "30 s each",
+   "timed": true,
+   "stresses": [
+    "shoulder"
+   ],
+   "equipment": "Bodyweight",
+   "images": [
+    "side_plank_0.jpg",
+    "side_plank_1.jpg"
+   ]
+  },
+  {
+   "id": "dead_bug",
+   "name": "Dead bug",
+   "category": "core",
+   "cues": [
+    "Lower back pressed to the floor",
+    "Opposite arm and leg go out",
+    "Slow",
+    "Breathe out as you extend"
+   ],
+   "why": "Core control without stressing the back.",
+   "sets": 3,
+   "reps": "8 each",
+   "timed": false,
+   "stresses": [],
+   "equipment": "Bodyweight",
+   "images": [
+    "dead_bug_0.jpg",
+    "dead_bug_1.jpg"
+   ]
+  },
+  {
+   "id": "pallof",
+   "name": "Pallof press",
+   "category": "core",
+   "cues": [
+    "Stand side-on to the cable",
+    "Press hands straight out",
+    "Don't let the cable turn you",
+    "Hold 2 seconds"
+   ],
+   "why": "Anti-rotation. Stability for groundstrokes.",
+   "sets": 3,
+   "reps": "10 each",
+   "timed": false,
+   "stresses": [],
+   "equipment": "Cable or band",
+   "images": [
+    "pallof_0.jpg",
+    "pallof_1.jpg"
+   ]
+  },
+  {
+   "id": "woodchop",
+   "name": "Cable woodchop",
+   "category": "core",
+   "cues": [
+    "Rotate from hips, not just arms",
+    "Pivot the back foot",
+    "Arms long",
+    "Control back"
+   ],
+   "why": "Rotational power like a forehand.",
+   "sets": 3,
+   "reps": "10 each",
+   "timed": false,
+   "stresses": [
+    "lowerBack"
+   ],
+   "equipment": "Cable",
+   "images": [
+    "woodchop_0.jpg",
+    "woodchop_1.jpg"
+   ]
+  },
+  {
+   "id": "hanging_leg_raise",
+   "name": "Hanging leg raise",
+   "category": "core",
+   "cues": [
+    "Dead hang, shoulders active",
+    "Lift legs without swinging",
+    "Curl pelvis up at the top",
+    "Slow down"
+   ],
+   "why": "Strong core + grip. Calisthenics base for L-sit.",
+   "sets": 3,
+   "reps": "8-12",
+   "timed": false,
+   "stresses": [
+    "shoulder"
+   ],
+   "equipment": "Bar",
+   "images": [
+    "hanging_leg_raise_0.jpg",
+    "hanging_leg_raise_1.jpg"
+   ]
+  },
+  {
+   "id": "ab_rollout",
+   "name": "Ab wheel rollout (knees)",
+   "category": "core",
+   "cues": [
+    "Start on your knees",
+    "Ribs down, glutes tight",
+    "Roll out only as far as you control",
+    "Pull back with your abs"
+   ],
+   "why": "Strong anti-extension. Protects the lower back.",
+   "sets": 3,
+   "reps": "6-10",
+   "timed": false,
+   "stresses": [
+    "lowerBack",
+    "shoulder"
+   ],
+   "equipment": "Ab wheel",
+   "images": [
+    "ab_rollout_0.jpg",
+    "ab_rollout_1.jpg"
+   ]
+  },
+  {
+   "id": "box_jump",
+   "name": "Box jump",
+   "category": "athletic",
+   "cues": [
+    "Swing arms and jump",
+    "Land soft and quiet",
+    "Knees out on landing",
+    "Step down, don't jump down"
+   ],
+   "why": "Explosive legs for first-step speed.",
+   "sets": 4,
+   "reps": "4-5",
+   "timed": false,
+   "stresses": [
+    "knee",
+    "ankle"
+   ],
+   "equipment": "Box",
+   "images": [
+    "box_jump_0.jpg",
+    "box_jump_1.jpg"
+   ]
+  },
+  {
+   "id": "lateral_bound",
+   "name": "Lateral bound",
+   "category": "athletic",
+   "cues": [
+    "Jump sideways off one leg",
+    "Land on the other leg",
+    "Stick the landing 1 second",
+    "Knee over toes"
+   ],
+   "why": "Side-to-side power for court movement.",
+   "sets": 3,
+   "reps": "6 each",
+   "timed": false,
+   "stresses": [
+    "knee",
+    "ankle",
+    "hip"
+   ],
+   "equipment": "Bodyweight",
+   "images": [
+    "lateral_bound_0.jpg",
+    "lateral_bound_1.jpg"
+   ]
+  },
+  {
+   "id": "kb_swing",
+   "name": "Kettlebell swing",
+   "category": "athletic",
+   "cues": [
+    "Hinge, don't squat",
+    "Snap hips forward",
+    "Arms are just ropes",
+    "Flat back"
+   ],
+   "why": "Hip power used in every shot.",
+   "sets": 4,
+   "reps": "10-15",
+   "timed": false,
+   "stresses": [
+    "lowerBack"
+   ],
+   "equipment": "Kettlebell",
+   "images": [
+    "kb_swing_0.jpg",
+    "kb_swing_1.jpg"
+   ]
+  },
+  {
+   "id": "landmine_180",
+   "name": "Landmine 180s",
+   "category": "athletic",
+   "cues": [
+    "Arms long, bar at the top",
+    "Rotate the bar side to side",
+    "Pivot the feet",
+    "Hips drive the turn"
+   ],
+   "why": "Rotation power, like forehand and backhand.",
+   "sets": 3,
+   "reps": "8 each",
+   "timed": false,
+   "stresses": [
+    "lowerBack",
+    "shoulder"
+   ],
+   "equipment": "Landmine bar",
+   "images": [
+    "landmine_180_0.jpg",
+    "landmine_180_1.jpg"
+   ]
+  },
+  {
+   "id": "farmer_walk",
+   "name": "Farmer's walk",
+   "category": "athletic",
+   "cues": [
+    "Heavy dumbbells",
+    "Stand tall, shoulders back",
+    "Short quick steps",
+    "Walk 30-40 m"
+   ],
+   "why": "Grip, core and posture all together.",
+   "sets": 3,
+   "reps": "40 m",
+   "timed": false,
+   "stresses": [
+    "wrist",
+    "lowerBack"
+   ],
+   "equipment": "Dumbbells",
+   "images": [
+    "farmer_walk_0.jpg",
+    "farmer_walk_1.jpg"
+   ]
+  },
+  {
+   "id": "cone_hops",
+   "name": "Lateral cone hops",
+   "category": "athletic",
+   "cues": [
+    "Two feet, hop side to side",
+    "Quick, light contacts",
+    "Stay on balls of feet",
+    "Arms help balance"
+   ],
+   "why": "Fast feet and ankle stiffness.",
+   "sets": 3,
+   "reps": "20 s",
+   "timed": true,
+   "stresses": [
+    "ankle",
+    "knee"
+   ],
+   "equipment": "Bodyweight",
+   "images": [
+    "cone_hops_0.jpg",
+    "cone_hops_1.jpg"
+   ]
+  },
+  {
+   "id": "wrist_curl",
+   "name": "Wrist curl",
+   "category": "forearm",
+   "cues": [
+    "Forearm on your thigh, palm up",
+    "Only the wrist moves",
+    "Full range",
+    "Light weight"
+   ],
+   "why": "Strong forearm flexors for the racket grip.",
+   "sets": 2,
+   "reps": "15",
+   "timed": false,
+   "stresses": [
+    "wrist",
+    "elbow"
+   ],
+   "equipment": "Dumbbell",
+   "images": [
+    "wrist_curl_0.jpg",
+    "wrist_curl_1.jpg"
+   ]
+  },
+  {
+   "id": "reverse_wrist_curl",
+   "name": "Reverse wrist curl",
+   "category": "forearm",
+   "cues": [
+    "Forearm on your thigh, palm down",
+    "Lift the back of the hand",
+    "Slow 3-second lower",
+    "Very light"
+   ],
+   "why": "Protects against tennis elbow.",
+   "sets": 2,
+   "reps": "15",
+   "timed": false,
+   "stresses": [
+    "wrist",
+    "elbow"
+   ],
+   "equipment": "Dumbbell",
+   "images": [
+    "reverse_wrist_curl_0.jpg",
+    "reverse_wrist_curl_1.jpg"
+   ]
+  },
+  {
+   "id": "worlds_greatest",
+   "name": "World's greatest stretch",
+   "category": "mobility",
+   "cues": [
+    "Long lunge",
+    "Elbow to the inside of the front foot",
+    "Rotate and reach to the sky",
+    "Breathe"
+   ],
+   "why": "Hips, hamstrings and upper back in one move.",
+   "sets": 1,
+   "reps": "5 each",
+   "timed": false,
+   "stresses": [
+    "hip"
+   ],
+   "equipment": "Bodyweight",
+   "images": [
+    "worlds_greatest_0.jpg",
+    "worlds_greatest_1.jpg"
+   ]
+  },
+  {
+   "id": "hip_flexor",
+   "name": "Kneeling hip flexor stretch",
+   "category": "mobility",
+   "cues": [
+    "Kneel on one knee",
+    "Squeeze the glute of the back leg",
+    "Shift hips forward a little",
+    "Tall chest"
+   ],
+   "why": "Opens tight hips from sitting and lunging.",
+   "sets": 1,
+   "reps": "45 s each",
+   "timed": true,
+   "stresses": [
+    "knee"
+   ],
+   "equipment": "Bodyweight",
+   "images": [
+    "hip_flexor_0.jpg",
+    "hip_flexor_1.jpg"
+   ]
+  },
+  {
+   "id": "hamstring_9090",
+   "name": "90/90 hamstring stretch",
+   "category": "mobility",
+   "cues": [
+    "Lie on your back",
+    "Hold thigh at 90 degrees",
+    "Straighten the knee slowly",
+    "Hold, don't bounce"
+   ],
+   "why": "Hamstrings after long sessions.",
+   "sets": 1,
+   "reps": "45 s each",
+   "timed": true,
+   "stresses": [],
+   "equipment": "Bodyweight",
+   "images": [
+    "hamstring_9090_0.jpg",
+    "hamstring_9090_1.jpg"
+   ]
+  },
+  {
+   "id": "childs_pose",
+   "name": "Child's pose",
+   "category": "mobility",
+   "cues": [
+    "Knees wide, hips to heels",
+    "Arms long in front",
+    "Breathe into your back",
+    "Relax"
+   ],
+   "why": "Calms down and stretches the back.",
+   "sets": 1,
+   "reps": "60 s",
+   "timed": true,
+   "stresses": [],
+   "equipment": "Bodyweight",
+   "images": [
+    "childs_pose_0.jpg",
+    "childs_pose_1.jpg"
+   ]
+  },
+  {
+   "id": "cat_stretch",
+   "name": "Cat-cow",
+   "category": "mobility",
+   "cues": [
+    "Hands and knees",
+    "Round the back up",
+    "Then let the belly drop",
+    "Move with your breath"
+   ],
+   "why": "Moves the whole spine.",
+   "sets": 1,
+   "reps": "10",
+   "timed": false,
+   "stresses": [],
+   "equipment": "Bodyweight",
+   "images": [
+    "cat_stretch_0.jpg",
+    "cat_stretch_1.jpg"
+   ]
+  },
+  {
+   "id": "calf_stretch",
+   "name": "Calf stretch",
+   "category": "mobility",
+   "cues": [
+    "Hands on the wall",
+    "Back leg straight, heel down",
+    "Lean forward",
+    "Then bend the knee a little"
+   ],
+   "why": "Calves and Achilles after court time.",
+   "sets": 1,
+   "reps": "45 s each",
+   "timed": true,
+   "stresses": [],
+   "equipment": "Bodyweight",
+   "images": [
+    "calf_stretch_0.jpg",
+    "calf_stretch_1.jpg"
+   ]
+  },
+  {
+   "id": "chest_stretch",
+   "name": "Chest and shoulder stretch",
+   "category": "mobility",
+   "cues": [
+    "Arm on a door frame",
+    "Step through gently",
+    "Feel the chest open",
+    "No pain in the shoulder"
+   ],
+   "why": "Opens the front of the shoulder.",
+   "sets": 1,
+   "reps": "30 s each",
+   "timed": true,
+   "stresses": [
+    "shoulder"
+   ],
+   "equipment": "Bodyweight",
+   "images": [
+    "chest_stretch_0.jpg",
+    "chest_stretch_1.jpg"
+   ]
+  },
+  {
+   "id": "upper_back_stretch",
+   "name": "Upper back stretch",
+   "category": "mobility",
+   "cues": [
+    "Hands together in front",
+    "Round your upper back",
+    "Push hands away",
+    "Breathe"
+   ],
+   "why": "Relaxes the upper back after serving.",
+   "sets": 1,
+   "reps": "30 s",
+   "timed": true,
+   "stresses": [],
+   "equipment": "Bodyweight",
+   "images": [
+    "upper_back_stretch_0.jpg",
+    "upper_back_stretch_1.jpg"
+   ]
+  },
+  {
+   "id": "adductor_stretch",
+   "name": "Groin stretch",
+   "category": "mobility",
+   "cues": [
+    "Wide stance or seated",
+    "Lean gently to one side",
+    "Back stays straight",
+    "Hold, don't bounce"
+   ],
+   "why": "Groin mobility for wide stances.",
+   "sets": 1,
+   "reps": "30 s each",
+   "timed": true,
+   "stresses": [
+    "hip"
+   ],
+   "equipment": "Bodyweight",
+   "images": [
+    "adductor_stretch_0.jpg",
+    "adductor_stretch_1.jpg"
+   ]
+  },
+  {
+   "id": "arm_circles",
+   "name": "Arm circles",
+   "category": "mobility",
+   "cues": [
+    "Arms out to the side",
+    "Small circles, then bigger",
+    "Both directions",
+    "Relaxed shoulders"
+   ],
+   "why": "Quick shoulder warm-up.",
+   "sets": 1,
+   "reps": "20 each way",
+   "timed": false,
+   "stresses": [],
+   "equipment": "Bodyweight",
+   "images": [
+    "arm_circles_0.jpg",
+    "arm_circles_1.jpg"
+   ]
+  },
+  {
+   "id": "sleeper_stretch",
+   "name": "Sleeper stretch",
+   "category": "mobility",
+   "cues": [
+    "Lie on your side, arm at 90 degrees",
+    "Other hand presses wrist gently down",
+    "Very gentle",
+    "Stop at any pinch"
+   ],
+   "why": "Keeps internal rotation for the serving arm.",
+   "sets": 1,
+   "reps": "30 s each",
+   "timed": true,
+   "stresses": [
+    "shoulder"
+   ],
+   "equipment": "Bodyweight",
+   "images": []
+  }
+ ]
+}
